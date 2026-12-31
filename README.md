@@ -21,18 +21,9 @@ This project gives me the opportunity to combine my interests in Electrical Engi
 - Visualize and investigate relationships between features.
 - Train different Machine Learning classification models.
 - Compare their performance and evaluate the results.
-- Investigate which features contribute most to the predictions.
 
 ## 📚 Sources & Resources
 
 - **Dataset:** [UCI Machine Learning Repository – Sensorless Drive Diagnosis](https://archive.ics.uci.edu/dataset/325/dataset+for+sensorless+drive+diagnosis)
 - **HarvardX:** [Introduction to Data Science](https://learning.edx.org/course/course-v1:HarvardX+CS109x+3T2024/home)
 - **Scikit-learn:** [Machine Learning Documentation](https://scikit-learn.org/stable/)
-
-## 🚧 Work in Progress
-
-This project is currently under development.
-
-I am working on understanding the dataset, preparing the data, and building the foundation for the Machine Learning models.
-
-More updates, analysis, and results will be added as the project progresses.
