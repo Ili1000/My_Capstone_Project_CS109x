@@ -1,18 +1,13 @@
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
-from sklearn import pipeline
-from sklearn.metrics import classification_report, mean_squared_error
-from sklearn.neighbors import KNeighborsRegressor
+from sklearn.metrics import classification_report
 from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import PolynomialFeatures
 from sklearn.pipeline import Pipeline
 from sklearn.model_selection import cross_validate, StratifiedKFold
 from sklearn.preprocessing import StandardScaler
 from sklearn.neighbors import KNeighborsClassifier
-from sklearn.metrics import accuracy_score
 from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay
-from ucimlrepo import fetch_ucirepo
 
 df = pd.read_csv(
     "Sensorless_drive_diagnosis.txt",
